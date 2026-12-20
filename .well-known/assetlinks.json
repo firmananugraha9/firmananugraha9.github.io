@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "id.sidik.merauke",
+      "sha256_cert_fingerprints": [
+        "97:87:6A:6D:ED:28:9D:28:57:CE:FE:D5:59:86:B8:56:E0:87:B3:CF:1C:73:66:C3:74:D9:2F:50:0E:C8:9D:53"
+      ]
+    }
+  }
+]
