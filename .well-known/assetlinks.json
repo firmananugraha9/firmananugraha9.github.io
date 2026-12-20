@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "id.sidik.merauke",
       "sha256_cert_fingerprints": [
-        "97:87:6A:6D:ED:28:9D:28:57:CE:FE:D5:59:86:B8:56:E0:87:B3:CF:1C:73:66:C3:74:D9:2F:50:0E:C8:9D:53"
+        "97:87:6A:6D:ED:28:9D:28:57:CE:FE:D5:59:86:B8:56:E0:87:B3:CF:1C:73:66:C3:74:D9:2F:50:0E:C8:9D:53",
+        "49:B4:5B:02:41:EC:F8:FA:4E:9B:CE:8A:45:40:EE:5C:C2:FD:28:D4:0E:D3:E8:BA:A5:0D:DA:E5:83:06:8E:54"
       ]
     }
   }
