@@ -1,2 +1,2 @@
-# firmananugraha9.github.io
-Public Android App Links association and generic landing page. No asset data.
+# Android App Links landing
+Public static page only. No asset records, photos, credentials, or private app source code.
